@@ -1,0 +1,29 @@
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.card p {
+  font-size: 13px;
+  color: #666;
+}
+.card h2 {
+  margin-top: 6px;
+  font-size: 18px;
+}
+.green h2 { color: #16a34a; }
+.red h2 { color: #dc2626; }
+.blue h2 { color: #2563eb; }
+@media (max-width: 600px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
